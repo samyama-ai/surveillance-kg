@@ -1,0 +1,36 @@
+{
+  "format": "samyama.icons/1",
+  "nodes": {
+    "Country": {
+      "icon": "lucide:Globe",
+      "color": "#60a5fa",
+      "caption": "name"
+    },
+    "Disease": {
+      "icon": "lucide:Bug",
+      "color": "#34d399",
+      "caption": "name"
+    },
+    "DiseaseReport": {
+      "icon": "lucide:FileText",
+      "color": "#f87171",
+      "caption": "year"
+    },
+    "HealthIndicator": {
+      "icon": "lucide:Gauge",
+      "color": "#22d3ee",
+      "caption": "name"
+    },
+    "Region": {
+      "icon": "lucide:Map",
+      "color": "#818cf8",
+      "caption": "name"
+    },
+    "VaccineCoverage": {
+      "icon": "lucide:Syringe",
+      "color": "#fbbf24",
+      "caption": "antigen"
+    }
+  },
+  "edges": {}
+}
